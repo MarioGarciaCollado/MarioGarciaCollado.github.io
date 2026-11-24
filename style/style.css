@@ -82,7 +82,33 @@ body {
 }
 
 .cv-section ul {
-  margin: 0;
+  marg.btn-print {
+  display: inline-block;
+  margin-top: 0.5rem;
+  margin-left: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: #fff;
+  color: #007854;
+  border: 2px solid #007854;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-print:hover {
+  background: #e8f5f0;
+}
+
+@media print {
+  .btn-contact,
+  .btn-print {
+    display: none;
+  }
+}
+in: 0;
   padding-left: 1.25re positim;
 }
 
@@ -97,7 +123,33 @@ body {
   padding: 0.6rem 1.2rem;
   background: #007854;
   color: #fff !important;
-  text-decoration: none !important;
+  text.btn-print {
+  display: inline-block;
+  margin-top: 0.5rem;
+  margin-left: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: #fff;
+  color: #007854;
+  border: 2px solid #007854;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-print:hover {
+  background: #e8f5f0;
+}
+
+@media print {
+  .btn-contact,
+  .btn-print {
+    display: none;
+  }
+}
+-decoration: none !important;
   border-radius: 6px;
   font-weight: 600;
   transition: background 0.2s;
@@ -147,4 +199,15 @@ body {
   .btn-print {
     display: none;
   }
+}
+
+.cv-status {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.2rem 0.65rem;
+  background: #e6f4ea;
+  color: #137333;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
